@@ -9,6 +9,10 @@
 ![Node.js](https://img.shields.io/badge/Node.js-24-green?logo=node.js&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-12.18-7F6458?logo=pnpm&logoColor=white)
 
+## 预览
+
+![babylon-3d-viewer 预览](docs/assets/image.png)
+
 ## 功能
 
 - **本地打开**：把模型文件直接拖到窗口，或使用底部工具栏的打开按钮；拖入文件夹会自动递归收集贴图等依赖。
