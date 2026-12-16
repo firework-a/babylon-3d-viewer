@@ -1,6 +1,6 @@
 [package]
 name = "babylon-viewer"
-version = "0.1.0"
+version = "0.1.1"
 description = "Babylon.js Sandbox 桌面版"
 authors = ["local"]
 edition = "2021"
