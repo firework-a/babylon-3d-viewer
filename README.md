@@ -86,7 +86,7 @@ Inspector 的部分文案来自 Fluent UI 内部或运行时拼接，除源码�
 `.github/workflows/build.yml` 会同时构建 Windows x64 / x86 两个 MSI：
 
 - push 到 `main` / `master`、PR、手动触发：构建并上传 workflow artifacts
-- push `v*` 标签：创建草稿 Release 并上传两个安装包
+- push `v*` 标签：直接发布 Release 并上传两个安装包
 
 工作流使用 `actions/checkout@v7`、`actions/setup-node@v6`（Node 24）、`pnpm/action-setup@v4`（pnpm 12.18.0）、`dtolnay/rust-toolchain@stable`、`tauri-apps/tauri-action@v1`。若创建 Release 报权限错误，请在 Settings → Actions → Workflow permissions 中开启 “Read and write permissions”。
 
